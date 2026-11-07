@@ -20,6 +20,35 @@ in steps. Between the steps the work is visible on
 <p>The <a href="https://github.com/mews-se/evlog-ios/milestones">open milestone</a> lists what the
 next version is meant to carry.</p>
 
+<h2>3.5 — 7 November 2026</h2>
+
+<p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
+and tagged <a href="https://github.com/mews-se/evlog-ios/releases/tag/v3.5">v3.5</a> on GitHub.</p>
+
+<p>The kilowatt-hours in a Statistics row were the energy charged in that period, so a day of
+driving without a charge read 0.0 kWh. A row now holds three lines: the distance, the energy the
+drives used and the efficiency first, then the number of drives and the driving time, and last the
+charges with the energy they added and what they cost. The energy used is worked out the way
+TeslaMate does it, from the range each drive took. A car left on the cable often drifts down a
+couple of percent and tops up again, and TeslaMate logs every top-up as a charge of its own. The
+app already joined charges at the same place with no drive between them when the level held, but a
+top-up starts a little below where the last one stopped, so one evening on the cable could still
+come out as three charges. The car's own count of added energy only goes back to zero when the
+cable comes out, so a charge whose first reading already counts energy now joins the one before it.
+That count is read from Grafana; without a Grafana address the level decides as before. The
+Statistics rows, the place ranking in Charging statistics, its AC and DC counts and the note about
+unpriced charges used to count every charge TeslaMate logged, while the place page they lead to
+counted joined ones. They all count joined charges now, and in Statistics each one goes on the day
+it started; the energy and cost add up to the same either way. In the Timeline, each day's heading
+says how far the car went and how much energy it took on, in place of the counts of drives and
+charges that the rows below already show. With the Drives or Charges filter only the matching
+figure is left, and when both do not fit next to a long date they step down a size together. A
+charge's cost tile turned into a link even with no TeslaMate address in Settings, and the link
+opened nothing; it is a link now only when the address is set. The README now names
+supercharge.info, which the range map gets its Supercharger list from, and Tessie, which a Tessie
+key brings in, next to the servers you run yourself, and it catches up with what the app has grown
+since it was written.</p>
+
 <h2>3.4.1 — 21 October 2026</h2>
 
 <p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
