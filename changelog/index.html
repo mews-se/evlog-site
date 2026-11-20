@@ -20,6 +20,35 @@ in steps. Between the steps the work is visible on
 <p>The <a href="https://github.com/mews-se/evlog-ios/milestones">open milestone</a> lists what the
 next version is meant to carry.</p>
 
+<h2>3.6 — 20 November 2026</h2>
+
+<p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
+and tagged <a href="https://github.com/mews-se/evlog-ios/releases/tag/v3.6">v3.6</a> on GitHub.</p>
+
+<p>One Units setting covered both distance and temperature, so the choice was kilometres with °C
+or miles with °F. In the UK the road signs are in miles and the weather is in °C, and neither
+fitted. The default made it worse: a phone set to the UK reports a measurement system of its own
+rather than metric, so the app landed on imperial and showed every temperature in Fahrenheit.
+Settings now has a Distance picker and a Temperature picker. Distance takes speed, altitude and
+consumption with it and still defaults to miles outside the metric regions. Temperature follows the
+phone's own temperature setting, which on a UK phone is °C, so such a phone now shows miles and °C
+from the start. A choice made in the old picker carries over to both on the first launch. Two
+texts spoke of kilometres whatever the setting, the footer under Temperature and consumption and
+the line under the range map, and with miles picked they now say so. In Statistics, a month row
+said what the month came to but not whether that was more or less than usual. A period's own view,
+the one a week, month, year or picked span opens into, now has a Compared with section under the
+total: the change in distance and in the energy the drives used, in percent, against the period
+before it and against the same period a year earlier. A week finds its counterpart a year back
+from its middle, so the weeks line up even though the year does not begin on the same weekday. A
+year is only held against the one before it, and a picked span against the same number of days
+before it and the same dates a year back. A period still running is held against the same stretch
+of the others, cut at the same day and hour, so half a month does not read as a quiet month, and
+the footer says over how many days the comparison runs. A period the log does not fully cover is
+left out, since a partly logged month would show a rise that is only the log starting, and a
+period with nothing to compare against shows no section at all. Cost is left out of the
+comparison, since most charges carry none and its change said more about what was recorded than
+what was paid. The README and the store description say the same of both changes.</p>
+
 <h2>3.5 — 7 November 2026</h2>
 
 <p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
