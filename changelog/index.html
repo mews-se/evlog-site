@@ -20,6 +20,41 @@ in steps. Between the steps the work is visible on
 <p>The <a href="https://github.com/mews-se/evlog-ios/milestones">open milestone</a> lists what the
 next version is meant to carry.</p>
 
+<h2>4.0 — 28 November 2026</h2>
+
+<p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
+and tagged <a href="https://github.com/mews-se/evlog-ios/releases/tag/v4.0">v4.0</a> on GitHub.</p>
+
+<p>Three new views, each built on data TeslaMate already keeps. Statistics has Speed and
+consumption next to Temperature and consumption: every drive of at least a kilometre goes into a
+band of 10 km/h, or 10 mph with miles picked, by its average speed over the whole drive with the
+stops included, and the chart sets each band's net consumption against a dashed average, up to a
+last band for 140 km/h or 90 mph and over. Bands with fewer than three drives are hidden, and a
+second chart shows how much of the driving happened at each speed. Personal records, the last row
+in the first section of Statistics, holds fourteen records. On the driving side they are the
+longest drive, the longest time behind the wheel, the most distance in one day, the top speed, the
+highest power, the strongest regen, the most efficient drive and the coldest and the hottest
+drive; on the charging side the fastest charge, the most energy in one charge, the most expensive
+charge, the cheapest per kWh and the lowest level at plug-in. Once the log spans more than one
+year, a picker shows the records of any single year, and every record opens the drive, charge or
+day behind it. The most efficient drive counts drives of at least 20 km, the coldest and the hottest
+those of at least 5 km, and the cheapest per kWh charges of at least 5 kWh that have a cost.
+Charges are joined the way the timeline joins top-ups on the same cable, and the fastest charge,
+the highest power TeslaMate logged during it, is read from Grafana and left out without a Grafana
+address. The idea for both views comes from two panels in
+<a href="https://github.com/jheredianet/Teslamate-CustomGrafanaDashboards">jheredianet's dashboards</a>
+for TeslaMate; the queries are the app's own. On the Overview a Tyre pressure tile takes the place
+of the Sentry tile. It shows the lowest and the highest of the four pressures right now, turns
+orange when the car warns of a low tyre, and opens a page with each tyre's median on the last day
+with readings and a chart of all four over three months, a year or the whole log, each line the
+daily median averaged over seven days with readings. Pressure follows the outside temperature, so
+the four lines rise and fall together, and the page looks instead for one tyre falling behind: a
+note appears when a tyre's daily median sits 0.2 bar, or 3 psi, below the middle one of the other
+three on three of the last seven days with readings. The page reads its history from Grafana and
+gives pressures in psi when distances are in miles, otherwise in bar. Sentry, with its tile gone,
+is a red dot at the front of the battery card's row of icons while it is on, and is not shown
+while it is off. The README and the store description cover all four changes.</p>
+
 <h2>3.6 — 20 November 2026</h2>
 
 <p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
