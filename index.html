@@ -19,7 +19,9 @@ statistics and battery health — and gives it an interface built for the phone,
 dashboard squeezed onto a small screen.</p>
 
 <p>It talks only to servers you run yourself. It never connects to Tesla, there is no account to
-create, no service in between, and nothing leaves your network.</p>
+create and no service in between. The one exception is optional: with a Tessie API key the app
+also asks Tessie for charging costs and your car's configuration. Without one, nothing leaves your
+network.</p>
 
 <p>EVLog is free and open source under the MIT licence — no ads, no in-app purchases, no
 analytics. The <a href="https://github.com/mews-se/evlog-ios">source code is on GitHub</a>.</p>
@@ -31,7 +33,8 @@ analytics. The <a href="https://github.com/mews-se/evlog-ios">source code is on 
       phone — the app's main data source</li>
   <li>Optionally Grafana, used for the visited-places map, battery health and a few queries the
       API does not expose</li>
-  <li>Optionally a Tessie API key, only to fill in charging costs TeslaMate never records</li>
+  <li>Optionally a Tessie API key, for the charging costs TeslaMate never records and the car's
+      configuration</li>
 </ul>
 
 <nav>

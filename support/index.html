@@ -12,7 +12,8 @@
 <p class="lede">EVLog is a free, unofficial iPhone client for TeslaMate.</p>
 
 <p>It reads drives, charges, statistics and battery health from your own instance and shows them on
-the phone. It connects only to servers you run yourself.</p>
+the phone. It connects only to servers you run yourself, and to Tessie if you add a Tessie API
+key.</p>
 
 <h2>Requirements</h2>
 
@@ -21,7 +22,8 @@ the phone. It connects only to servers you run yourself.</p>
   <li>teslamateapi reachable from your phone — the app's main data source</li>
   <li>Optionally Grafana, used for the visited-places map, battery health and a few queries the API
       does not expose</li>
-  <li>Optionally a Tessie API key, only to fill in charging costs TeslaMate never records</li>
+  <li>Optionally a Tessie API key, for the charging costs TeslaMate never records and the car's
+      configuration</li>
 </ul>
 
 <p>All addresses are configured under Settings in the app. Nothing is filled in to begin with, so
