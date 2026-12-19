@@ -20,6 +20,25 @@ in steps. Between the steps the work is visible on
 <p>The <a href="https://github.com/mews-se/evlog-ios/milestones">open milestone</a> lists what the
 next version is meant to carry.</p>
 
+<h2>4.1 — 19 December 2026</h2>
+
+<p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
+and tagged <a href="https://github.com/mews-se/evlog-ios/releases/tag/v4.1">v4.1</a> on GitHub.</p>
+
+<p>A smaller version about one record and about Grafana. Personal records had a single most
+efficient drive, counted over drives of at least 20 km, so a shorter drive could never hold it. It
+is now two records: the most efficient drive covers drives of 10 to 50 km, and a new most efficient
+long drive covers those of 50 km or more, or 6.2 to 31.1 miles and 31.1 miles or more with miles
+picked. That makes fifteen records. The rest is about Grafana, which fills in what the TeslaMate API
+lacks, from the model name and battery health to the visited places map and the tyre pressure
+history. TeslaMate ships its Grafana with anonymous access turned off, and until now the app could
+not tell that apart from any other failure, so the visited places map and the tyre pressure page
+ended in an error that did not say why. Both now say that Grafana refused access and name the
+setting to change, GF_AUTH_ANONYMOUS_ENABLED=true. Settings has a Test connection button under the
+Grafana address, like the ones for the server and Tessie, which checks that Grafana lets the app in
+and can read the TeslaMate database, and the note under the field lists what Grafana is used for.
+The README's section on opening Grafana to the app says the same.</p>
+
 <h2>4.0 — 28 November 2026</h2>
 
 <p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
