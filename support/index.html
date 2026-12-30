@@ -12,8 +12,8 @@
 <p class="lede">EVLog is a free, unofficial iPhone client for TeslaMate.</p>
 
 <p>It reads drives, charges, statistics and battery health from your own instance and shows them on
-the phone. It connects only to servers you run yourself, and to Tessie if you add a Tessie API
-key.</p>
+the phone. It connects to servers you run yourself, to supercharge.info for the range map's list of
+Superchargers, and to Tessie if you add a Tessie API key.</p>
 
 <h2>Requirements</h2>
 
@@ -22,8 +22,8 @@ key.</p>
   <li>teslamateapi reachable from your phone — the app's main data source</li>
   <li>Optionally Grafana, used for the visited-places map, battery health and a few queries the API
       does not expose</li>
-  <li>Optionally a Tessie API key, for the charging costs TeslaMate never records and the car's
-      configuration</li>
+  <li>Optionally a Tessie API key, for the charging costs TeslaMate never records, the battery's
+      temperature and the car's configuration</li>
 </ul>
 
 <p>All addresses are configured under Settings in the app. Nothing is filled in to begin with, so
@@ -38,6 +38,10 @@ for permission to access devices on the local network the first time.</p>
 <p><strong>Some charging costs are missing.</strong> TeslaMate never receives Supercharger costs
 from Tesla. They can be entered manually in TeslaMate, or filled in automatically if you add a
 Tessie API key in Settings.</p>
+
+<p><strong>The battery's temperature is missing.</strong> TeslaMate does not record it, so it comes
+from Tessie and needs a Tessie API key in Settings. The overview only shows it when the car has been
+awake in the past half hour.</p>
 
 <p><strong>The visited-places map and battery health are empty.</strong> Both read from Grafana
 rather than teslamateapi. Add your Grafana address in Settings.</p>
