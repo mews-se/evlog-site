@@ -20,6 +20,28 @@ in steps. Between the steps the work is visible on
 <p>The <a href="https://github.com/mews-se/evlog-ios/milestones">open milestone</a> lists what the
 next version is meant to carry.</p>
 
+<h2>4.2 — 30 December 2026</h2>
+
+<p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
+and tagged <a href="https://github.com/mews-se/evlog-ios/releases/tag/v4.2">v4.2</a> on GitHub.</p>
+
+<p>This version brings the battery's temperature, and pages that load on slower servers. TeslaMate
+does not record how warm the battery is, because Tesla only sends it through Fleet Telemetry. Tessie
+keeps it, so with a Tessie API key in Settings EVLog now shows it in two places. The battery card on
+the overview has the latest reading from the past half hour, and the page for a charge draws the
+temperature under the charge curve, as a band from the coldest to the warmest module. Drag along
+either chart and both follow, so the power and the temperature are read at the same moment. Older
+charges get the chart too, as far back as Tessie has readings for the car. When a car wakes up,
+Tessie repeats the temperature from before it fell asleep for a few minutes, and that can be several
+degrees off. Those readings are left out, so the overview may go without a temperature for a moment.
+The other part is about loading. On a slow server with a Grafana address filled in, Statistics could
+say that some of the data could not be loaded and leave the driving out. To mark the drives where
+the battery heater ran, the app has to look through every position TeslaMate has logged, and it did
+that while the drives and charges were being fetched from the same database. Statistics, the
+timeline and the country pages now fetch the drives and charges first, so on a slow server the
+heater marks may appear a little after the rest. The timeline also looks only at the period it
+shows. Last, a temperature just below zero is now shown as 0° and no longer as -0°.</p>
+
 <h2>4.1 — 19 December 2026</h2>
 
 <p><a href="https://apps.apple.com/app/evlog/id6802532911">On the App Store</a>
